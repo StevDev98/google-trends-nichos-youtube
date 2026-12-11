@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investigación de nichos para YouTube · Google Trends</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 .35rem; }
+  .sub { color: #6b7280; margin: 0 0 2rem; }
+  h2 { font-size: 1.05rem; margin: 2rem 0 .6rem; }
+  ul { padding-left: 1.1rem; }
+  li { margin: .35rem 0; }
+  a { color: #2563eb; }
+  .files li { list-style: none; padding: .6rem 0; border-bottom: 1px solid #e5e7eb; }
+  .files .name { font-weight: 600; }
+  .files .desc { color: #6b7280; font-size: .92rem; }
+  code { background: rgba(127,127,127,.16); padding: .1rem .3rem; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>Investigación de nichos para YouTube con Google Trends</h1>
+<p class="sub">10 nichos · 100 términos · 30 comparaciones · búsqueda de YouTube · todo el mundo · 12 meses y 5 años · 2026-12-11</p>
+
+<p><a href="https://github.com/&lt;owner&gt;/&lt;repo&gt;/archive/refs/heads/main.zip"><strong>Descargar todo en un ZIP</strong></a></p>
+
+<h2>Archivos</h2>
+<ul class="files">
+  <li><a class="name" href="01_resumen_nichos.md">01_resumen_nichos.md</a><div class="desc">Informe completo: configuración, resumen ejecutivo, resultados por nicho, descubrimientos, subnichos, limitaciones y términos a validar con vidIQ.</div></li>
+  <li><a class="name" href="02_resumen_terminos.csv">02_resumen_terminos.csv</a><div class="desc">Medias, variaciones a 90 días, picos, % de ceros, tendencia y calidad por término y periodo (150 filas).</div></li>
+  <li><a class="name" href="03_series_temporales.csv">03_series_temporales.csv</a><div class="desc">Serie trimestral de interés por término y comparación (289 filas).</div></li>
+  <li><a class="name" href="04_interes_geografico.csv">04_interes_geografico.csv</a><div class="desc">Top 10 de países por término, N01–N07 (271 filas).</div></li>
+  <li><a class="name" href="05_consultas_relacionadas.csv">05_consultas_relacionadas.csv</a><div class="desc">Consultas principales y en aumento por término (215 filas).</div></li>
+  <li><a class="name" href="06_oportunidades_contenido.csv">06_oportunidades_contenido.csv</a><div class="desc">60 ideas de video con evidencia de Trends, formato, duración, confianza y necesidad de validación con vidIQ.</div></li>
+  <li><a class="name" href="07_metadatos.json">07_metadatos.json</a><div class="desc">Configuración, 30 comparaciones con URL, variantes probadas, errores y consultas sin datos.</div></li>
+  <li><a class="name" href="08_datos_originales/">08_datos_originales/</a><div class="desc">Cómo reexportar los CSV originales de Trends y la petición exacta de cada comparación.</div></li>
+</ul>
+
+<h2>Cómo leer los datos</h2>
+<ul>
+  <li>Los índices son relativos (0–100) y se normalizan dentro de cada grupo de comparación: no se comparan entre grupos.</li>
+  <li>Miden búsquedas dentro de YouTube, no visualizaciones, retención ni competencia.</li>
+  <li>El valor 0 y el «aumento puntual» son valores originales de Google Trends, no ausencias ni porcentajes.</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,274 @@
+nicho_id,comparacion_id,termino,pais,posicion,indice_original
+
+N01,N01-C1,"Historia de Nokia","Perú",1,100
+N01,N01-C1,"Historia de Nokia","Argentina",2,50
+N01,N01-C1,"Historia de Nokia","México",3,50
+N01,N01-C1,"Qué pasó con BlackBerry","Islas Aland",1,100
+N01,N01-C1,"Historia de McDonald's","Gibraltar",1,100
+N01,N01-C1,"Historia de McDonald's","Antigua y Barbuda",2,1
+N01,N01-C1,"Por qué quebró Kodak","Islas Caimán",1,100
+N01,N01-C1,"Qué pasó con Blockbuster","Vanuatu",1,100
+N01,N01-C1,"Qué pasó con Blockbuster","Grecia",2,1
+
+N02,N02-C1,"Lost media","Chile",1,100
+N02,N02-C1,"Lost media","Argentina",2,75
+N02,N02-C1,"Lost media","Perú",3,71
+N02,N02-C1,"Lost media","Paraguay",4,69
+N02,N02-C1,"Lost media","México",5,66
+N02,N02-C1,"Lost media","Uruguay",6,61
+N02,N02-C1,"Lost media","El Salvador",7,57
+N02,N02-C1,"Lost media","Costa Rica",8,54
+N02,N02-C1,"Lost media","Bolivia",9,53
+N02,N02-C1,"Lost media","Puerto Rico",10,53
+N02,N02-C1,"Misterios de internet","Costa Rica",1,100
+N02,N02-C1,"Misterios de internet","Chile",2,92
+N02,N02-C1,"Misterios de internet","México",3,85
+N02,N02-C1,"Misterios de internet","Perú",4,70
+N02,N02-C1,"Misterios de internet","Paraguay",5,66
+N02,N02-C1,"Misterios de internet","Bolivia",6,55
+N02,N02-C1,"Misterios de internet","Argentina",7,55
+N02,N02-C1,"Misterios de internet","Panamá",8,48
+N02,N02-C1,"Misterios de internet","Ecuador",9,40
+N02,N02-C1,"Misterios de internet","Colombia",10,40
+N02,N02-C1,"Dark web","Portugal",1,100
+N02,N02-C1,"Dark web","Brasil",2,89
+N02,N02-C1,"Dark web","Italia",3,89
+N02,N02-C1,"Dark web","Canadá",4,70
+N02,N02-C1,"Dark web","Noruega",5,66
+N02,N02-C1,"Dark web","Chequia",6,65
+N02,N02-C1,"Dark web","Pakistán",7,65
+N02,N02-C1,"Dark web","Grecia",8,64
+N02,N02-C1,"Dark web","Reino Unido",9,62
+N02,N02-C1,"Dark web","Túnez",10,62
+N02,N02-C1,"Cicada 3301","Suecia",1,100
+N02,N02-C1,"Cicada 3301","Chile",2,96
+N02,N02-C1,"Cicada 3301","España",3,84
+N02,N02-C1,"Cicada 3301","Lituania",4,80
+N02,N02-C1,"Cicada 3301","Costa Rica",5,76
+N02,N02-C1,"Cicada 3301","Uruguay",6,72
+N02,N02-C1,"Cicada 3301","Argentina",7,68
+N02,N02-C1,"Cicada 3301","Portugal",8,68
+N02,N02-C1,"Cicada 3301","Nicaragua",9,66
+N02,N02-C1,"Cicada 3301","Paraguay",10,64
+N02,N02-C1,"Internet antiguo","Chile",1,100
+N02,N02-C1,"Internet antiguo","Ecuador",2,68
+N02,N02-C1,"Internet antiguo","Perú",3,63
+N02,N02-C1,"Internet antiguo","Colombia",4,57
+N02,N02-C1,"Internet antiguo","Bolivia",5,57
+N02,N02-C1,"Internet antiguo","México",6,42
+N02,N02-C1,"Internet antiguo","Argentina",7,36
+N02,N02-C1,"Internet antiguo","Guatemala",8,31
+N02,N02-C1,"Internet antiguo","España",9,26
+N02,N02-C1,"Internet antiguo","Venezuela",10,26
+
+N03,N03-C1,"Agentes IA","España",1,100
+N03,N03-C1,"Agentes IA","Colombia",2,65
+N03,N03-C1,"Agentes IA","Chile",3,61
+N03,N03-C1,"Agentes IA","Brasil",4,61
+N03,N03-C1,"Agentes IA","Uruguay",5,53
+N03,N03-C1,"Agentes IA","Angola",6,47
+N03,N03-C1,"Agentes IA","Argentina",7,45
+N03,N03-C1,"Agentes IA","Perú",8,45
+N03,N03-C1,"Agentes IA","Portugal",9,45
+N03,N03-C1,"Agentes IA","Costa Rica",10,38
+N03,N03-C1,"Inteligencia artificial","Cuba",1,100
+N03,N03-C1,"Inteligencia artificial","España",2,96
+N03,N03-C1,"Inteligencia artificial","Colombia",3,84
+N03,N03-C1,"Inteligencia artificial","Perú",4,78
+N03,N03-C1,"Inteligencia artificial","Costa Rica",5,76
+N03,N03-C1,"Inteligencia artificial","Uruguay",6,76
+N03,N03-C1,"Inteligencia artificial","Venezuela",7,72
+N03,N03-C1,"Inteligencia artificial","Argentina",8,70
+N03,N03-C1,"Inteligencia artificial","Bolivia",9,66
+N03,N03-C1,"Inteligencia artificial","Chile",10,64
+N03,N03-C1,"Burbuja IA","España",1,100
+N03,N03-C1,"Burbuja IA","Costa Rica",2,82
+N03,N03-C1,"Burbuja IA","Chile",3,60
+N03,N03-C1,"Burbuja IA","Perú",4,56
+N03,N03-C1,"Burbuja IA","Colombia",5,52
+N03,N03-C1,"Burbuja IA","Uruguay",6,52
+N03,N03-C1,"Burbuja IA","Argentina",7,43
+N03,N03-C1,"Burbuja IA","México",8,34
+N03,N03-C1,"Burbuja IA","Bolivia",9,34
+N03,N03-C1,"Burbuja IA","Venezuela",10,26
+N03,N03-C1,"AGI","Samoa",1,100
+N03,N03-C1,"AGI","Malasia",2,13
+N03,N03-C1,"AGI","Papúa Nueva Guinea",3,12
+N03,N03-C1,"AGI","Mozambique",4,6
+N03,N03-C1,"AGI","Hungría",5,6
+N03,N03-C1,"AGI","Serbia",6,5
+N03,N03-C1,"AGI","Nepal",7,5
+N03,N03-C1,"AGI","Angola",8,4
+N03,N03-C1,"AGI","Polonia",9,4
+N03,N03-C1,"AGI","Burkina Faso",10,4
+N03,N03-C1,"Automatización IA","España",1,100
+N03,N03-C1,"Automatización IA","Colombia",2,50
+N03,N03-C1,"Automatización IA","Perú",3,35
+N03,N03-C1,"Automatización IA","Argentina",4,28
+N03,N03-C1,"Automatización IA","Chile",5,28
+N03,N03-C1,"Automatización IA","Venezuela",6,21
+N03,N03-C1,"Automatización IA","Ecuador",7,14
+N03,N03-C1,"Automatización IA","México",8,7
+
+N04,N04-C1,"Civilizaciones perdidas","España",1,100
+N04,N04-C1,"Civilizaciones perdidas","Chile",2,27
+N04,N04-C1,"Civilizaciones perdidas","Argentina",3,22
+N04,N04-C1,"Civilizaciones perdidas","Colombia",4,11
+N04,N04-C1,"Civilizaciones perdidas","México",5,11
+N04,N04-C1,"Civilizaciones perdidas","Perú",6,11
+N04,N04-C1,"Atlántida","Honduras",1,100
+N04,N04-C1,"Atlántida","Uruguay",2,17
+N04,N04-C1,"Atlántida","España",3,8
+N04,N04-C1,"Atlántida","El Salvador",4,6
+N04,N04-C1,"Atlántida","México",5,5
+N04,N04-C1,"Atlántida","Ecuador",6,5
+N04,N04-C1,"Atlántida","República Dominicana",7,4
+N04,N04-C1,"Atlántida","Costa Rica",8,4
+N04,N04-C1,"Atlántida","Santa Elena",9,4
+N04,N04-C1,"Atlántida","Guatemala",10,4
+N04,N04-C1,"Egipto antiguo","España",1,100
+N04,N04-C1,"Egipto antiguo","Uruguay",2,100
+N04,N04-C1,"Egipto antiguo","Perú",3,68
+N04,N04-C1,"Egipto antiguo","Argentina",4,64
+N04,N04-C1,"Egipto antiguo","Chile",5,59
+N04,N04-C1,"Egipto antiguo","Bolivia",6,54
+N04,N04-C1,"Egipto antiguo","México",7,54
+N04,N04-C1,"Egipto antiguo","Nicaragua",8,52
+N04,N04-C1,"Egipto antiguo","Colombia",9,52
+N04,N04-C1,"Egipto antiguo","Paraguay",10,50
+N04,N04-C1,"Arqueología","Santa Elena",1,100
+N04,N04-C1,"Arqueología","España",2,56
+N04,N04-C1,"Arqueología","Cuba",3,40
+N04,N04-C1,"Arqueología","Perú",4,35
+N04,N04-C1,"Arqueología","Uruguay",5,30
+N04,N04-C1,"Arqueología","Costa Rica",6,26
+N04,N04-C1,"Arqueología","Panamá",7,25
+N04,N04-C1,"Arqueología","Chile",8,24
+N04,N04-C1,"Arqueología","Puerto Rico",9,23
+N04,N04-C1,"Arqueología","Colombia",10,22
+N04,N04-C1,"Imperio romano","España",1,100
+N04,N04-C1,"Imperio romano","Costa Rica",2,71
+N04,N04-C1,"Imperio romano","Chile",3,67
+N04,N04-C1,"Imperio romano","Uruguay",4,58
+N04,N04-C1,"Imperio romano","Perú",5,57
+N04,N04-C1,"Imperio romano","Colombia",6,56
+N04,N04-C1,"Imperio romano","Argentina",7,51
+N04,N04-C1,"Imperio romano","Cuba",8,46
+N04,N04-C1,"Imperio romano","Paraguay",9,46
+N04,N04-C1,"Imperio romano","Nicaragua",10,40
+
+N05,N05-C1,"Megaproyectos","España",1,100
+N05,N05-C1,"Megaproyectos","Chile",2,92
+N05,N05-C1,"Megaproyectos","Panamá",3,76
+N05,N05-C1,"Megaproyectos","Perú",4,61
+N05,N05-C1,"Megaproyectos","Colombia",5,50
+N05,N05-C1,"Megaproyectos","Uruguay",6,46
+N05,N05-C1,"Megaproyectos","Nicaragua",7,46
+N05,N05-C1,"Megaproyectos","República Dominicana",8,42
+N05,N05-C1,"Megaproyectos","Costa Rica",9,38
+N05,N05-C1,"Megaproyectos","Guatemala",10,34
+N05,N05-C1,"Megaconstrucciones","Venezuela",1,100
+N05,N05-C1,"Megaconstrucciones","España",2,95
+N05,N05-C1,"Megaconstrucciones","Panamá",3,90
+N05,N05-C1,"Megaconstrucciones","Costa Rica",4,88
+N05,N05-C1,"Megaconstrucciones","Paraguay",5,71
+N05,N05-C1,"Megaconstrucciones","Perú",6,66
+N05,N05-C1,"Megaconstrucciones","Colombia",7,64
+N05,N05-C1,"Megaconstrucciones","Argentina",8,61
+N05,N05-C1,"Megaconstrucciones","Chile",9,61
+N05,N05-C1,"Megaconstrucciones","Ecuador",10,61
+N05,N05-C1,"NEOM","Bangladés",1,100
+N05,N05-C1,"NEOM","Arabia Saudí",2,62
+N05,N05-C1,"NEOM","Tanzania",3,55
+N05,N05-C1,"NEOM","Emiratos Árabes Unidos",4,49
+N05,N05-C1,"NEOM","Catar",5,48
+N05,N05-C1,"NEOM","Angola",6,36
+N05,N05-C1,"NEOM","Noruega",7,32
+N05,N05-C1,"NEOM","Reino Unido",8,31
+N05,N05-C1,"NEOM","Nueva Zelanda",9,27
+N05,N05-C1,"NEOM","Australia",10,27
+N05,N05-C1,"Ciudades abandonadas","Costa Rica",1,100
+N05,N05-C1,"Ciudades abandonadas","Argentina",2,77
+N05,N05-C1,"Ciudades abandonadas","Bolivia",3,66
+N05,N05-C1,"Ciudades abandonadas","Ecuador",4,66
+N05,N05-C1,"Ciudades abandonadas","Chile",5,66
+N05,N05-C1,"Ciudades abandonadas","México",6,55
+N05,N05-C1,"Ciudades abandonadas","España",7,55
+N05,N05-C1,"Ciudades abandonadas","Perú",8,55
+N05,N05-C1,"Ciudades abandonadas","Colombia",9,44
+N05,N05-C1,"Ciudades abandonadas","Venezuela",10,44
+
+N06,N06-C1,"Crisis económica","Costa Rica",1,100
+N06,N06-C1,"Crisis económica","Santa Elena",2,68
+N06,N06-C1,"Crisis económica","España",3,57
+N06,N06-C1,"Crisis económica","Perú",4,47
+N06,N06-C1,"Crisis económica","Bolivia",5,42
+N06,N06-C1,"Crisis económica","Colombia",6,31
+N06,N06-C1,"Crisis económica","Ecuador",7,31
+N06,N06-C1,"Crisis económica","Chile",8,31
+N06,N06-C1,"Crisis económica","Argentina",9,31
+N06,N06-C1,"Crisis económica","Irlanda",10,31
+N06,N06-C1,"Economía mundial","Mauricio",1,100
+N06,N06-C1,"Economía mundial","El Salvador",2,20
+N06,N06-C1,"Economía mundial","Perú",3,12
+N06,N06-C1,"Economía mundial","Ecuador",4,12
+N06,N06-C1,"Economía mundial","España",5,10
+N06,N06-C1,"Economía mundial","Venezuela",6,7
+N06,N06-C1,"Economía mundial","Chile",7,7
+N06,N06-C1,"Economía mundial","Colombia",8,7
+N06,N06-C1,"Economía mundial","Argentina",9,5
+N06,N06-C1,"Economía mundial","México",10,5
+N06,N06-C1,"Geopolítica","España",1,100
+N06,N06-C1,"Geopolítica","Brasil",2,94
+N06,N06-C1,"Geopolítica","Angola",3,89
+N06,N06-C1,"Geopolítica","Portugal",4,66
+N06,N06-C1,"Geopolítica","Mozambique",5,58
+N06,N06-C1,"Geopolítica","Uruguay",6,55
+N06,N06-C1,"Geopolítica","Cuba",7,44
+N06,N06-C1,"Geopolítica","Venezuela",8,38
+N06,N06-C1,"Geopolítica","Bolivia",9,29
+N06,N06-C1,"Geopolítica","Argentina",10,27
+N06,N06-C1,"Deuda mundial","España",1,100
+N06,N06-C1,"Guerra comercial","Chile",1,100
+N06,N06-C1,"Guerra comercial","Venezuela",2,87
+N06,N06-C1,"Guerra comercial","República Dominicana",3,75
+N06,N06-C1,"Guerra comercial","Colombia",4,75
+N06,N06-C1,"Guerra comercial","México",5,75
+N06,N06-C1,"Guerra comercial","Portugal",6,75
+N06,N06-C1,"Guerra comercial","Ecuador",7,75
+N06,N06-C1,"Guerra comercial","Perú",8,62
+N06,N06-C1,"Guerra comercial","Guatemala",9,50
+N06,N06-C1,"Guerra comercial","Bolivia",10,50
+
+N07,N07-C1,"Historia de los videojuegos","Cuba",1,100
+N07,N07-C1,"Historia de los videojuegos","Argentina",2,65
+N07,N07-C1,"Historia de los videojuegos","Santa Elena",3,60
+N07,N07-C1,"Historia de los videojuegos","Costa Rica",4,50
+N07,N07-C1,"Historia de los videojuegos","España",5,50
+N07,N07-C1,"Historia de los videojuegos","Bolivia",6,45
+N07,N07-C1,"Historia de los videojuegos","Chile",7,40
+N07,N07-C1,"Historia de los videojuegos","Colombia",8,40
+N07,N07-C1,"Historia de los videojuegos","México",9,30
+N07,N07-C1,"Historia de los videojuegos","Perú",10,30
+N07,N07-C1,"Misterios de videojuegos","México",1,100
+N07,N07-C1,"Misterios de videojuegos","Argentina",2,100
+N07,N07-C1,"Misterios de videojuegos","Colombia",3,50
+N07,N07-C1,"Consolas retro","España",1,100
+N07,N07-C1,"Consolas retro","Chile",2,74
+N07,N07-C1,"Consolas retro","Perú",3,66
+N07,N07-C1,"Consolas retro","Argentina",4,62
+N07,N07-C1,"Consolas retro","Costa Rica",5,59
+N07,N07-C1,"Consolas retro","Uruguay",6,59
+N07,N07-C1,"Consolas retro","México",7,55
+N07,N07-C1,"Consolas retro","Paraguay",8,55
+N07,N07-C1,"Consolas retro","Ecuador",9,51
+N07,N07-C1,"Consolas retro","Colombia",10,51
+N07,N07-C1,"Desarrollo de videojuegos","España",1,100
+N07,N07-C1,"Desarrollo de videojuegos","Argentina",2,57
+N07,N07-C1,"Desarrollo de videojuegos","Chile",3,42
+N07,N07-C1,"Desarrollo de videojuegos","Colombia",4,36
+N07,N07-C1,"Desarrollo de videojuegos","República Dominicana",5,36
+N07,N07-C1,"Desarrollo de videojuegos","Perú",6,31
+N07,N07-C1,"Desarrollo de videojuegos","Venezuela",7,31
+N07,N07-C1,"Desarrollo de videojuegos","México",8,21
+N07,N07-C1,"Desarrollo de videojuegos","Ecuador",9,15

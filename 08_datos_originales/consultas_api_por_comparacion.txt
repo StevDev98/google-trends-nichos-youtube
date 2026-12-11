@@ -1,0 +1,92 @@
+Peticiones exactas usadas en Google Trends (endpoint /trends/api/explore?hl=es&tz=0&req=<payload URL-encoded>)
+Todas con property = "youtube" (búsqueda de YouTube), geo vacío (todo el mundo) y category 0 (todas las categorías).
+
+N01-C1 today 12-m
+{"comparisonItem":[{"keyword":"Historia de Nokia","geo":"","time":"today 12-m"},{"keyword":"Qué pasó con BlackBerry","geo":"","time":"today 12-m"},{"keyword":"Historia de McDonald's","geo":"","time":"today 12-m"},{"keyword":"Por qué quebró Kodak","geo":"","time":"today 12-m"},{"keyword":"Qué pasó con Blockbuster","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N01-C2 today 5-y
+{"comparisonItem":[{"keyword":"Historia de Nokia","geo":"","time":"today 5-y"},{"keyword":"Qué pasó con BlackBerry","geo":"","time":"today 5-y"},{"keyword":"Historia de McDonald's","geo":"","time":"today 5-y"},{"keyword":"Por qué quebró Kodak","geo":"","time":"today 5-y"},{"keyword":"Qué pasó con Blockbuster","geo":"","time":"today 5-y"}],"category":0,"property":"youtube"}
+
+N01-V1 today 12-m
+{"comparisonItem":[{"keyword":"Nokia","geo":"","time":"today 12-m"},{"keyword":"BlackBerry","geo":"","time":"today 12-m"},{"keyword":"McDonald’s","geo":"","time":"today 12-m"},{"keyword":"Kodak","geo":"","time":"today 12-m"},{"keyword":"Blockbuster","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N02-C1 today 12-m
+{"comparisonItem":[{"keyword":"Lost media","geo":"","time":"today 12-m"},{"keyword":"Misterios de internet","geo":"","time":"today 12-m"},{"keyword":"Dark web","geo":"","time":"today 12-m"},{"keyword":"Cicada 3301","geo":"","time":"today 12-m"},{"keyword":"Internet antiguo","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N02-C2 today 5-y
+{"comparisonItem":[{"keyword":"Lost media","geo":"","time":"today 5-y"},{"keyword":"Misterios de internet","geo":"","time":"today 5-y"},{"keyword":"Dark web","geo":"","time":"today 5-y"},{"keyword":"Cicada 3301","geo":"","time":"today 5-y"},{"keyword":"Internet antiguo","geo":"","time":"today 5-y"}],"category":0,"property":"youtube"}
+
+N02-V1 today 12-m
+{"comparisonItem":[{"keyword":"lost media","geo":"","time":"today 12-m"},{"keyword":"deep web","geo":"","time":"today 12-m"},{"keyword":"internet de los 2000","geo":"","time":"today 12-m"},{"keyword":"misterios de internet","geo":"","time":"today 12-m"},{"keyword":"cicada 3301","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N03-C1 today 12-m
+{"comparisonItem":[{"keyword":"Agentes IA","geo":"","time":"today 12-m"},{"keyword":"Inteligencia artificial","geo":"","time":"today 12-m"},{"keyword":"Burbuja IA","geo":"","time":"today 12-m"},{"keyword":"AGI","geo":"","time":"today 12-m"},{"keyword":"Automatización IA","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N03-C2 today 5-y
+{"comparisonItem":[{"keyword":"Agentes IA","geo":"","time":"today 5-y"},{"keyword":"Inteligencia artificial","geo":"","time":"today 5-y"},{"keyword":"Burbuja IA","geo":"","time":"today 5-y"},{"keyword":"AGI","geo":"","time":"today 5-y"},{"keyword":"Automatización IA","geo":"","time":"today 5-y"}],"category":0,"property":"youtube"}
+
+N03-V1 today 12-m
+{"comparisonItem":[{"keyword":"inteligencia artificial","geo":"","time":"today 12-m"},{"keyword":"agentes de ia","geo":"","time":"today 12-m"},{"keyword":"agi","geo":"","time":"today 12-m"},{"keyword":"automatización con ia","geo":"","time":"today 12-m"},{"keyword":"chatgpt","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N04-C1 today 12-m
+{"comparisonItem":[{"keyword":"Civilizaciones perdidas","geo":"","time":"today 12-m"},{"keyword":"Atlántida","geo":"","time":"today 12-m"},{"keyword":"Egipto antiguo","geo":"","time":"today 12-m"},{"keyword":"Arqueología","geo":"","time":"today 12-m"},{"keyword":"Imperio romano","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N04-C2 today 5-y
+{"comparisonItem":[{"keyword":"Civilizaciones perdidas","geo":"","time":"today 5-y"},{"keyword":"Atlántida","geo":"","time":"today 5-y"},{"keyword":"Egipto antiguo","geo":"","time":"today 5-y"},{"keyword":"Arqueología","geo":"","time":"today 5-y"},{"keyword":"Imperio romano","geo":"","time":"today 5-y"}],"category":0,"property":"youtube"}
+
+N04-V1 today 12-m
+{"comparisonItem":[{"keyword":"atlantida","geo":"","time":"today 12-m"},{"keyword":"civilizaciones perdidas","geo":"","time":"today 12-m"},{"keyword":"egipto antiguo","geo":"","time":"today 12-m"},{"keyword":"arqueologia","geo":"","time":"today 12-m"},{"keyword":"imperio romano","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N05-C1 today 12-m
+{"comparisonItem":[{"keyword":"Megaproyectos","geo":"","time":"today 12-m"},{"keyword":"Megaconstrucciones","geo":"","time":"today 12-m"},{"keyword":"NEOM","geo":"","time":"today 12-m"},{"keyword":"Ciudades abandonadas","geo":"","time":"today 12-m"},{"keyword":"Ingeniería extrema","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N05-C2 today 5-y
+{"comparisonItem":[{"keyword":"Megaproyectos","geo":"","time":"today 5-y"},{"keyword":"Megaconstrucciones","geo":"","time":"today 5-y"},{"keyword":"NEOM","geo":"","time":"today 5-y"},{"keyword":"Ciudades abandonadas","geo":"","time":"today 5-y"},{"keyword":"Ingeniería extrema","geo":"","time":"today 5-y"}],"category":0,"property":"youtube"}
+
+N05-V1 today 12-m
+{"comparisonItem":[{"keyword":"megaproyectos","geo":"","time":"today 12-m"},{"keyword":"megaconstrucciones","geo":"","time":"today 12-m"},{"keyword":"neom","geo":"","time":"today 12-m"},{"keyword":"ciudades abandonadas","geo":"","time":"today 12-m"},{"keyword":"ingenieria extrema","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N06-C1 today 12-m
+{"comparisonItem":[{"keyword":"Crisis económica","geo":"","time":"today 12-m"},{"keyword":"Economía mundial","geo":"","time":"today 12-m"},{"keyword":"Geopolítica","geo":"","time":"today 12-m"},{"keyword":"Deuda mundial","geo":"","time":"today 12-m"},{"keyword":"Guerra comercial","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N06-C2 today 5-y
+{"comparisonItem":[{"keyword":"Crisis económica","geo":"","time":"today 5-y"},{"keyword":"Economía mundial","geo":"","time":"today 5-y"},{"keyword":"Geopolítica","geo":"","time":"today 5-y"},{"keyword":"Deuda mundial","geo":"","time":"today 5-y"},{"keyword":"Guerra comercial","geo":"","time":"today 5-y"}],"category":0,"property":"youtube"}
+
+N06-V1 today 12-m
+{"comparisonItem":[{"keyword":"crisis economica global","geo":"","time":"today 12-m"},{"keyword":"economia global","geo":"","time":"today 12-m"},{"keyword":"geopolitica mundial","geo":"","time":"today 12-m"},{"keyword":"deuda de estados unidos","geo":"","time":"today 12-m"},{"keyword":"guerra comercial eeuu china","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N07-C1 today 12-m
+{"comparisonItem":[{"keyword":"Videojuegos cancelados","geo":"","time":"today 12-m"},{"keyword":"Historia de los videojuegos","geo":"","time":"today 12-m"},{"keyword":"Misterios de videojuegos","geo":"","time":"today 12-m"},{"keyword":"Consolas retro","geo":"","time":"today 12-m"},{"keyword":"Desarrollo de videojuegos","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N07-C2 today 5-y
+{"comparisonItem":[{"keyword":"Videojuegos cancelados","geo":"","time":"today 5-y"},{"keyword":"Historia de los videojuegos","geo":"","time":"today 5-y"},{"keyword":"Misterios de videojuegos","geo":"","time":"today 5-y"},{"keyword":"Consolas retro","geo":"","time":"today 5-y"},{"keyword":"Desarrollo de videojuegos","geo":"","time":"today 5-y"}],"category":0,"property":"youtube"}
+
+N07-V1 today 12-m
+{"comparisonItem":[{"keyword":"juegos cancelados","geo":"","time":"today 12-m"},{"keyword":"historia videojuegos","geo":"","time":"today 12-m"},{"keyword":"misterios videojuegos","geo":"","time":"today 12-m"},{"keyword":"consolas antiguas","geo":"","time":"today 12-m"},{"keyword":"game dev","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N08-C1 today 12-m
+{"comparisonItem":[{"keyword":"Dopamina","geo":"","time":"today 12-m"},{"keyword":"Procrastinación","geo":"","time":"today 12-m"},{"keyword":"Manipulación psicológica","geo":"","time":"today 12-m"},{"keyword":"Adicción al celular","geo":"","time":"today 12-m"},{"keyword":"Psicología humana","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N08-C2 today 5-y
+{"comparisonItem":[{"keyword":"Dopamina","geo":"","time":"today 5-y"},{"keyword":"Procrastinación","geo":"","time":"today 5-y"},{"keyword":"Manipulación psicológica","geo":"","time":"today 5-y"},{"keyword":"Adicción al celular","geo":"","time":"today 5-y"},{"keyword":"Psicología humana","geo":"","time":"today 5-y"}],"category":0,"property":"youtube"}
+
+N08-V1 today 12-m
+{"comparisonItem":[{"keyword":"dopamina","geo":"","time":"today 12-m"},{"keyword":"procrastinacion","geo":"","time":"today 12-m"},{"keyword":"manipulacion psicologica","geo":"","time":"today 12-m"},{"keyword":"adiccion al celular","geo":"","time":"today 12-m"},{"keyword":"psicologia","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N09-C1 today 12-m
+{"comparisonItem":[{"keyword":"Windows Phone","geo":"","time":"today 12-m"},{"keyword":"Tecnología retro","geo":"","time":"today 12-m"},{"keyword":"Obsolescencia programada","geo":"","time":"today 12-m"},{"keyword":"Teléfonos antiguos","geo":"","time":"today 12-m"},{"keyword":"Windows XP","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N09-C2 today 5-y
+{"comparisonItem":[{"keyword":"Windows Phone","geo":"","time":"today 5-y"},{"keyword":"Tecnología retro","geo":"","time":"today 5-y"},{"keyword":"Obsolescencia programada","geo":"","time":"today 5-y"},{"keyword":"Teléfonos antiguos","geo":"","time":"today 5-y"},{"keyword":"Windows XP","geo":"","time":"today 5-y"}],"category":0,"property":"youtube"}
+
+N09-V1 today 12-m
+{"comparisonItem":[{"keyword":"windows phone","geo":"","time":"today 12-m"},{"keyword":"tecnologia retro","geo":"","time":"today 12-m"},{"keyword":"obsolescencia programada","geo":"","time":"today 12-m"},{"keyword":"telefonos antiguos","geo":"","time":"today 12-m"},{"keyword":"windows xp","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N10-C1 today 12-m
+{"comparisonItem":[{"keyword":"Estafas piramidales","geo":"","time":"today 12-m"},{"keyword":"Esquema Ponzi","geo":"","time":"today 12-m"},{"keyword":"Fraudes financieros","geo":"","time":"today 12-m"},{"keyword":"Theranos","geo":"","time":"today 12-m"},{"keyword":"Enron","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
+
+N10-C2 today 5-y
+{"comparisonItem":[{"keyword":"Estafas piramidales","geo":"","time":"today 5-y"},{"keyword":"Esquema Ponzi","geo":"","time":"today 5-y"},{"keyword":"Fraudes financieros","geo":"","time":"today 5-y"},{"keyword":"Theranos","geo":"","time":"today 5-y"},{"keyword":"Enron","geo":"","time":"today 5-y"}],"category":0,"property":"youtube"}
+
+N10-V1 today 12-m
+{"comparisonItem":[{"keyword":"estafas piramidales","geo":"","time":"today 12-m"},{"keyword":"esquema ponzi","geo":"","time":"today 12-m"},{"keyword":"fraudes financieros","geo":"","time":"today 12-m"},{"keyword":"theranos","geo":"","time":"today 12-m"},{"keyword":"enron","geo":"","time":"today 12-m"}],"category":0,"property":"youtube"}
