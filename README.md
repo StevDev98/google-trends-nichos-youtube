@@ -10,7 +10,7 @@ Estudio de demanda y evolución de **10 nichos** para un canal de YouTube en esp
 ## Descarga
 
 - **Todo en un ZIP:** [google-trends-nichos-youtube.zip](https://github.com/StevDev98/google-trends-nichos-youtube/archive/refs/heads/main.zip) (o el botón verde **Code → Download ZIP** en este repositorio).
-- **Página con todos los archivos enlazados:** https://cdn.jsdelivr.net/gh/StevDev98/google-trends-nichos-youtube@main/index.html
+- **Página con todos los archivos enlazados:** https://raw.githack.com/StevDev98/google-trends-nichos-youtube/main/index.html
 - **Archivos sueltos:** clic en cualquier archivo del repositorio y luego en *Download raw file*.
 
 ## Archivos
